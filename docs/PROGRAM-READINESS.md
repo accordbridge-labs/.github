@@ -119,6 +119,18 @@ branding, claims or product scope were copied. Merged as
 [advisory](https://github.com/accordbridge-labs/accordbridge-contracts/actions/runs/46084153932).
 These are documentation-only changes; they do not add wallet evidence.
 
+**Wallet onboarding UI (partial issue #9):** on 2 December 2026 the frontend
+added a "Next step for you" checklist, two wallet-status cards and explicit
+Freighter error guidance in
+[PR #31](https://github.com/accordbridge-labs/accordbridge-frontend/pull/31)
+(`f2d9c6a87141`). Browser coverage rose from 48 to 52 passing tests, but those
+tests use synthetic API fixtures and do not drive the Freighter extension.
+Issue #9 remains open for keyboard/small-screen review, real Freighter error
+branches and the manual two-wallet check. Post-merge checks succeeded:
+[app](https://github.com/accordbridge-labs/accordbridge-frontend/actions/runs/46801088873) and
+[advisory](https://github.com/accordbridge-labs/accordbridge-frontend/actions/runs/46801088827).
+This is a UI change, not hosted wallet evidence.
+
 **Activity gap partly closed:** the newest merged commits at the earlier review
 were 30 October (backend), 26 October (frontend) and 24 October (contracts).
 The 27 November merges above add substantive, tested changes on all three
