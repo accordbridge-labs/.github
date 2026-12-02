@@ -131,6 +131,17 @@ branches and the manual two-wallet check. Post-merge checks succeeded:
 [advisory](https://github.com/accordbridge-labs/accordbridge-frontend/actions/runs/46801088827).
 This is a UI change, not hosted wallet evidence.
 
+**Dashboard overview:** on 2 December 2026 the frontend added a role-aware
+"Why AccordBridge" overview with a six-step journey and next-action guidance in
+[PR #32](https://github.com/accordbridge-labs/accordbridge-frontend/pull/32)
+(`5c5c47e29415`). Browser coverage rose from 52 to 56 passing tests. The
+current stage is derived only from published versions, acceptances and
+`fundingStarted`; the overview does not claim wallet or chain state it cannot
+observe, and the new tests use synthetic fixtures. Post-merge checks succeeded:
+[app](https://github.com/accordbridge-labs/accordbridge-frontend/actions/runs/46804321035) and
+[advisory](https://github.com/accordbridge-labs/accordbridge-frontend/actions/runs/46804321003).
+H01–H26 remain **NOT RUN**.
+
 **Activity gap partly closed:** the newest merged commits at the earlier review
 were 30 October (backend), 26 October (frontend) and 24 October (contracts).
 The 27 November merges above add substantive, tested changes on all three
